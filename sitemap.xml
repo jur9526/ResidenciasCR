@@ -2,25 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://residenciascostarica.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://residenciascostarica.com/propiedades</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://residenciascostarica.com/propiedades-alquiler</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://residenciascostarica.com/inmueble/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -61,18 +61,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://residenciascostarica.com/inmueble/casa-nueva-en-venta-condominio-casa-hacienda-33012849</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://residenciascostarica.com/inmueble/hermosa-casa-en-venta-en-heredia-33013190</loc>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://residenciascostarica.com/inmueble/estrena-casa-por-33217545</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -91,8 +79,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://residenciascostarica.com/inmueble/venta-de-casa-condominio-pueblo-nuevo-33207565</loc>
-    <lastmod>2026-11-02</lastmod>
+    <loc>https://residenciascostarica.com/inmueble/casa-nueva-en-venta-condominio-casa-hacienda-33012849</loc>
+    <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -105,6 +93,24 @@
   <url>
     <loc>https://residenciascostarica.com/inmueble/estrena-casa-en-santo-domingo-de-heredia-32273860</loc>
     <lastmod>2026-11-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://residenciascostarica.com/inmueble/excelente-oportunidad-para-vivir-o-invertir-en-el-corazon-de-curridabat-31254567</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://residenciascostarica.com/inmueble/hermosa-casa-en-venta-en-heredia-33013190</loc>
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://residenciascostarica.com/inmueble/venta-de-casa-condominio-pueblo-nuevo-33207565</loc>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -170,12 +176,6 @@
   </url>
   <url>
     <loc>https://residenciascostarica.com/inmueble/propiedad-en-venta-de-inversion-en-san-ramon-de-tres-rios-inversion-restaurante-29377845</loc>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://residenciascostarica.com/inmueble/excelente-oportunidad-para-vivir-o-invertir-en-el-corazon-de-curridabat-31254567</loc>
     <lastmod>2026-09-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
